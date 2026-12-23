@@ -1,0 +1,27 @@
+ac.DROP=__import__('re').compile(ac.DROP.pattern.replace('light(?!ning)','light(?!ning|blue)')+'|tow|jack|extpower|ext-power|truck|fuel_|pipe-|cable-|tiedown|reflect|hotspot|ski$|antenna|\\bfx\\b|shockwave|condens',2)
+def u(k,p=None,**c):
+    r,s,q=C[k];C[k]=(r,p or s,dict(q,**c))
+u('f14','Models/f-14b.xml');u('f15','Models/f15c.xml');u('r44','Models/main.xml');u('b190','Models/B1900D.xml')
+u('alo3',drop='rescu|loudspeak|AN-?M|^box$|Door-Marq',skip='Rescue|Rope|Effects|treuil')
+u('c5',drop='FlapWash|vortex|wash|glass_?ref|Eng\\d.Exh|plume')
+u('dhc2',drop='^prop$|propdisk|propfast|Tube')
+u('dhc6',skip='Equipment|fuel|power|tiedown|truck|floats|skis|ground',drop='LHWheel|RHWheel|LHfrt|RHfrt|Floats|ski|bluntnose|floatplane|slat')
+u('e500',skip='jack|externalpower|Ground|external|gpu|extpow',drop='gas.spring|cable|ice')
+u('har',drop='numPad|toggle|^flip|knob|Handle|Lever|RedButton|xtraInsts|Boom|^Cube|^Circle$')
+u('jas37',skip='ext-power|crosshair',drop='^blah')
+u('tor',drop='ShockWave|^blah|FuelHose|_pylon|Cylinder')
+u('pc7',drop='^prop$')
+u('v22');u('b29')
+u('zepp');u('f100',plain=True);u('b722',plain=True);u('b712',plain=True);u('b190',plain=True)
+ac.DROP=__import__('re').compile(ac.DROP.pattern+'|volume|\\.spot$|slowprop|fastprop|gabarit',2)
+u('har',drop='numPad|toggle|^flip|knob|Handle|Lever|RedButton|xtraInsts|Boom|^Cube|^Circle$|^Mesh',skip='Alarm|Eagle|stores|loads')
+u('dc10','Models/DC-10-30.xml;Models/DC-10-main.xml',plain=True,skip='Pushback|Lights|Flightdeck|gear')
+del C['be99']
+ac.DROP=__import__('re').compile(ac.DROP.pattern+'|fastener|rivet|screw|bolt|reheat',2)
+u('har',drop=C['har'][2]['drop']+'|ADEN|^Pylon3',skip='Alarm|Eagle|stores|loads|ADEN|optional')
+
+u('f15',drop='inside|inner$|mirror|canopyframe')
+for k in('f15','f14','f35','b1','c5'):u(k,grey=[.36,.40,.43,1])
+u('b1',drop='bay|gear|wheel|door|strut|Cylinder')
+u('as50',drop='inside|_int')
+del C['ball']

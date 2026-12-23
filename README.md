@@ -1,2 +1,49 @@
-# vigie
-Vigie : avions, hélicoptères, navires, satellites et météo en direct sur Android. Sans compte ni clé.
+<p align="center"><img src="icone.svg" width="96" alt=""></p>
+
+# Vigie
+
+Avions, hélicoptères, navires, satellites et météo en direct, sur Android. Sans compte, sans clé, sans publicité.
+
+**[Télécharger la dernière version](https://github.com/KevVal/vigie/releases/latest)**
+
+## Installer
+
+1. Ouvrez le lien ci-dessus sur votre téléphone et touchez le fichier `.apk`.
+2. Android demande d'autoriser votre navigateur à installer des applications : acceptez, puis validez.
+3. Pour une mise à jour, installez par-dessus l'ancienne version. Vos réglages restent.
+
+Il faut Android 7 ou plus récent. L'application n'est pas sur le Play Store : votre téléphone peut donc afficher un avertissement. Ne l'installez que depuis cette page.
+
+## Ce que fait Vigie
+
+- **Trafic :** avions, hélicoptères et navires, avec trajet, photos, filtres, suivis et alertes
+- **Vues :** carte, globe, vue 3D, cockpit et passerelle, vue AR
+- **Météo :** température, vent, pluie, radar, foudre et plus, à superposer
+- **Aéroports :** plan, météo, et carte officielle pour la France
+- **Espace :** ISS et satellites, avec les prochains passages
+- **Caméras :** vidéos publiques en direct
+
+## À savoir
+
+- Les positions viennent de réseaux de récepteurs, souvent bénévoles. Il peut manquer des appareils, surtout au large.
+- Ne pas utiliser pour piloter ni pour naviguer.
+- Vigie n'a pas de serveur. Le téléphone interroge directement les fournisseurs de données, qui voient donc son adresse IP et la zone affichée. Vos suivis et réglages restent sur le téléphone.
+- Une fois par jour, l'application regarde ici si une nouvelle version existe. C'est désactivable dans Réglages.
+
+## Vérifier le fichier
+
+Empreinte SHA-256 du certificat de signature, identique pour toutes les versions :
+
+`0bc6c351a30626054c4a94f344256586c64e1e0992f9aaf455177ce2d4766eb3`
+
+## Sources et licences
+
+Les sources de données sont citées dans l'application (Réglages). Les licences des composants sont dans [LICENCES-TIERS.txt](LICENCES-TIERS.txt).
+
+Les maquettes d'avions viennent de FlightGear, FGMEMBERS et des dépôts [fr24-3d-models](https://github.com/Flightradar24/fr24-3d-models) et [FlightAirMap-3dmodels](https://github.com/Ysurac/FlightAirMap-3dmodels), sous licence GPL v2. Les versions modifiées pour Vigie sont dans [maquettes-3d](maquettes-3d), avec [la licence](maquettes-3d/LICENCE.txt).
+
+Vigie est un projet personnel, sans lien avec Flightradar24, ADS-B Exchange ou VesselFinder.
+
+## Contact
+
+Une question ou un problème : ouvrez une [issue](https://github.com/KevVal/vigie/issues).
