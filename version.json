@@ -1,11 +1,9 @@
 {
- "version": "1.10",
+ "version": "1.11",
  "date": "2026-12-23",
- "sha256": "79d8ad75a32a373681ad1bd1a11aa63b333085d9de1c8412c258b23538626e57",
+ "sha256": "5409e1bf55c64c8cf80ccf5e76e06caa24e8ffc52377064137f67964b0469f09",
  "nouveautes": [
-  "Vigie prévient quand une nouvelle version existe",
-  "Panneau météo réductible, sans couper la météo",
-  "Vue 3D plus légère, avec reprise automatique",
-  "Carte officielle des aéroports français dans l'appli"
+  "Petit guide à la première ouverture",
+  "Le guide se revoit depuis les Réglages"
  ]
 }
