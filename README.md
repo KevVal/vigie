@@ -4,11 +4,11 @@
 
 Avions, hélicoptères, navires, satellites et météo en direct, sur Android. Sans compte, sans clé, sans publicité.
 
-**[Télécharger la dernière version](https://github.com/KevVal/vigie/releases/latest)**
+**[Télécharger Vigie](https://github.com/KevVal/vigie/raw/main/Vigie.apk)** (version et nouveautés dans [version.json](version.json))
 
 ## Installer
 
-1. Ouvrez le lien ci-dessus sur votre téléphone et touchez le fichier `.apk`.
+1. Ouvrez le lien ci-dessus sur votre téléphone, puis touchez le fichier `Vigie.apk` téléchargé.
 2. Android demande d'autoriser votre navigateur à installer des applications : acceptez, puis validez.
 3. Pour une mise à jour, installez par-dessus l'ancienne version. Vos réglages restent.
 
