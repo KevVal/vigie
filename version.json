@@ -1,9 +1,9 @@
 {
- "version": "1.11",
+ "version": "1.11.1",
  "date": "2026-12-23",
- "sha256": "5409e1bf55c64c8cf80ccf5e76e06caa24e8ffc52377064137f67964b0469f09",
+ "sha256": "3ca049ab8d4cb9d235263d6d4285af744220293e63c247368db85693d5a278f2",
  "nouveautes": [
-  "Petit guide à la première ouverture",
-  "Le guide se revoit depuis les Réglages"
+  "Photos vérifiées : seulement l'appareil ou le même modèle",
+  "Globe : les boutons ne se chevauchent plus quand la fiche est agrandie"
  ]
 }
