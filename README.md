@@ -20,7 +20,8 @@ Il faut Android 7 ou plus récent. L'application n'est pas sur le Play Store : v
 - **Vues :** carte, globe, vue 3D, cockpit et passerelle, vue AR
 - **Météo :** température, vent, pluie, radar, foudre et plus, à superposer
 - **Aéroports :** plan, météo, et carte officielle pour la France
-- **Catastrophes naturelles :** séismes, tsunamis, volcans, cyclones et inondations, avec les zones touchées
+- **Catastrophes naturelles :** séismes, tsunamis, volcans, cyclones et inondations, avec les zones touchées et des images satellite récentes
+- **Suivi d'actualité :** les derniers titres sur un événement au choix, les sources officielles et des alertes
 - **Espace :** ISS et satellites, avec les prochains passages, lancements de fusées et sites de lancement
 - **Carte du ciel :** étoiles, constellations, planètes, galaxies et nébuleuses, en suivant les mouvements du téléphone
 - **Univers en 3D :** planètes et lunes avec leur vraie surface, étoiles et galaxies, de 1800 à 2050
@@ -31,7 +32,8 @@ Il faut Android 7 ou plus récent. L'application n'est pas sur le Play Store : v
 - Les positions viennent de réseaux de récepteurs, souvent bénévoles. Il peut manquer des appareils, surtout au large.
 - Ne pas utiliser pour piloter ni pour naviguer.
 - Les catastrophes affichées ne remplacent pas les alertes officielles. En cas de danger, suivez les consignes des autorités.
-- Vigie n'a pas de serveur. Le téléphone interroge directement les fournisseurs de données, qui voient donc son adresse IP et la zone affichée. Vos suivis et réglages restent sur le téléphone.
+- Vigie n'a pas de serveur. Le téléphone interroge directement les fournisseurs de données, qui voient donc son adresse IP et la zone affichée. Vos suivis et réglages restent sur le téléphone, sauf les sujets d'actualité suivis : ils sont envoyés à Google Actualités (ou à GDELT en secours) et à Wikipédia pour la recherche.
+- Les titres d'actualité viennent de Google Actualités, pour un usage personnel et non commercial. Les articles s'ouvrent chez leurs éditeurs.
 - Une fois par jour, l'application regarde ici si une nouvelle version existe. C'est désactivable dans Réglages.
 
 ## Vérifier le fichier

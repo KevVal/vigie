@@ -1,12 +1,11 @@
 {
- "version": "1.13.4",
+ "version": "1.14",
  "date": "2026-12-25",
- "sha256": "312e189ec1fd805e549fe27b8e987e466f436644177e09ebd806338274dd1104",
+ "sha256": "a899ec44c1ea428b8425f04fde0a01c3a37fc0ba87bdceab7c6232cc44a4c545",
  "nouveautes": [
-  "Carte du ciel qui suit le téléphone, avec étoiles, planètes, galaxies et nébuleuses",
-  "Univers en 3D avec de vrais globes, et voyage dans le temps de 1800 à 2050",
-  "Catastrophes naturelles : séismes, tsunamis, volcans, cyclones et inondations (feux retirés pour le moment)",
-  "Lancements de fusées, sites de lancement et photos des stations spatiales",
-  "Toute la météo au même endroit, et modèles 3D plus réalistes en zoomant"
+  "Suivi d'actualité : un sujet au choix, ses derniers titres, les sources officielles et des alertes",
+  "Images satellite récentes et datées dans les fiches des catastrophes, avec retour à une date passée",
+  "Volcans réparés, avec les nuages de cendres du moment",
+  "Globe : relief dessiné autrement, pour supprimer les rayures en zoomant"
  ]
 }

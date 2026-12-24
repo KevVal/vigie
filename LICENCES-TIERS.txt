@@ -412,7 +412,7 @@ Séismes : USGS (domaine public).
 Maquette de la Station spatiale internationale : NASA 3D Resources (NASA IGOAL), allégée. Images et maquettes NASA : domaine public.
 Soleil : NASA, SDO et équipe HMI. Lune : NASA, Scientific Visualization Studio.
 Profondeur des mers : tuiles Terrarium (NOAA ETOPO1), réduites à 512 × 512 points.
-Volcans : Smithsonian Institution et USGS. Feux : NASA EONET et GIBS (VIIRS). Cyclones, inondations : GDACS. Tsunamis : NOAA.
+Volcans : NASA EONET, d'après la Smithsonian Institution. Feux : NASA EONET et GIBS (VIIRS). Cyclones, inondations : GDACS. Tsunamis : NOAA.
 Lancements : The Space Devs, Launch Library 2.
 Maquette de Tiangong : dessinée par Vigie.
 
@@ -445,3 +445,8 @@ Io, Europe, Ganymède, Callisto : USGS Astrogeology, NASA/JPL Galileo et Voyager
 Mimas, Titan : NASA/JPL-Caltech/Space Science Institute. Encelade, Téthys, Dioné, Rhéa, Japet : NASA/JPL-Caltech/SSI/LPI (couleurs adoucies).
 Triton : NASA/JPL-Caltech/LPI. Pluton : NASA/JHUAPL/SwRI. Charon : équipe New Horizons, NASA, JHUAPL, SwRI, LPI, USGS 2017.
 Fichiers réunis par le paquet astraeus (MIT).
+
+=== Suivi d'actualité et images des catastrophes (version 1.14)
+Titres et liens : Google Actualités, flux lu par le téléphone comme un lecteur de flux personnel, pour un usage personnel et non commercial ; les articles restent la propriété de leurs éditeurs. En secours : projet GDELT.
+Images satellite : NASA Worldview Snapshots, GIBS et ESDIS ; VIIRS NOAA-20, Harmonized Landsat Sentinel-2 (contient des données Copernicus Sentinel).
+Lieux et articles d'ensemble : Wikipédia (CC BY-SA). Photos : Wikimedia Commons, auteurs cités.
