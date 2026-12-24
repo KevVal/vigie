@@ -407,3 +407,41 @@ Webcams : contributeurs OpenStreetMap (ODbL). Compagnies : OpenFlights (ODbL).
 Lumières nocturnes : NASA Earth Observatory, Black Marble (domaine public), image reprise du paquet three-globe (MIT).
 Relief : tuiles Terrarium, Mapzen et partenaires (AWS Open Data).
 Séismes : USGS (domaine public).
+
+=== Version 1.12
+Maquette de la Station spatiale internationale : NASA 3D Resources (NASA IGOAL), allégée. Images et maquettes NASA : domaine public.
+Soleil : NASA, SDO et équipe HMI. Lune : NASA, Scientific Visualization Studio.
+Profondeur des mers : tuiles Terrarium (NOAA ETOPO1), réduites à 512 × 512 points.
+Volcans : Smithsonian Institution et USGS. Feux : NASA EONET et GIBS (VIIRS). Cyclones, inondations : GDACS. Tsunamis : NOAA.
+Lancements : The Space Devs, Launch Library 2.
+Maquette de Tiangong : dessinée par Vigie.
+
+=== Version 1.13
+Étoiles : HYG Database 4.1, David Nash (CC BY-SA 4.0), allégée. Galaxies, nébuleuses et amas : OpenNGC, Mattia Verga (CC BY-SA 4.0), allégé.
+Le fichier ciel.json, tiré de ces deux catalogues, est partagé sous la même licence CC BY-SA 4.0 : https://creativecommons.org/licenses/by-sa/4.0/
+Constellations, noms d'étoiles et éléments des planètes : d3-celestial, Copyright (c) 2015, Olaf Frohn (BSD 3 clauses).
+Copyright (c) 2015, Olaf Frohn
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+Voie lactée : ESA, Gaia, DPAC (CC BY-SA 3.0 IGO), carte de flux en couleurs, image adoucie et assombrie, servie par le CDS de Strasbourg.
+Photos du ciel : Digitized Sky Survey 2 (STScI, AAO, Caltech), service hips2fits du CDS, Strasbourg.
+Textes : Wikipédia (CC BY-SA). Photos : Wikimedia Commons, auteurs cités sous chaque image.
+
+Orbites des lunes : ajustées par Vigie sur NASA/JPL Horizons et PyEphem.
+
+=== Globes des astres (version 1.13.3), images réduites par Vigie
+Terre : NASA Earth Observatory, Blue Marble Next Generation (Reto Stöckli). Lune : NASA Scientific Visualization Studio, CGI Moon Kit.
+Soleil, Mercure, Vénus, Mars, Jupiter, Saturne, Uranus, Neptune : Solar System Scope (CC BY 4.0), d'après la NASA.
+Io, Europe, Ganymède, Callisto : USGS Astrogeology, NASA/JPL Galileo et Voyager (domaine public).
+Mimas, Titan : NASA/JPL-Caltech/Space Science Institute. Encelade, Téthys, Dioné, Rhéa, Japet : NASA/JPL-Caltech/SSI/LPI (couleurs adoucies).
+Triton : NASA/JPL-Caltech/LPI. Pluton : NASA/JHUAPL/SwRI. Charon : équipe New Horizons, NASA, JHUAPL, SwRI, LPI, USGS 2017.
+Fichiers réunis par le paquet astraeus (MIT).

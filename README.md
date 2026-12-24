@@ -2,7 +2,7 @@
 
 # Vigie
 
-Avions, hélicoptères, navires, satellites et météo en direct, sur Android. Sans compte, sans clé, sans publicité.
+Avions, hélicoptères, navires, satellites, météo et carte du ciel, sur Android. Sans compte, sans clé, sans publicité.
 
 **[Télécharger Vigie](https://github.com/KevVal/vigie/raw/main/Vigie.apk)** (version et nouveautés dans [version.json](version.json))
 
@@ -20,13 +20,17 @@ Il faut Android 7 ou plus récent. L'application n'est pas sur le Play Store : v
 - **Vues :** carte, globe, vue 3D, cockpit et passerelle, vue AR
 - **Météo :** température, vent, pluie, radar, foudre et plus, à superposer
 - **Aéroports :** plan, météo, et carte officielle pour la France
-- **Espace :** ISS et satellites, avec les prochains passages
+- **Catastrophes naturelles :** séismes, tsunamis, volcans, cyclones, inondations et feux, avec les zones touchées
+- **Espace :** ISS et satellites, avec les prochains passages, lancements de fusées et sites de lancement
+- **Carte du ciel :** étoiles, constellations, planètes, galaxies et nébuleuses, en suivant les mouvements du téléphone
+- **Univers en 3D :** planètes et lunes avec leur vraie surface, étoiles et galaxies, de 1800 à 2050
 - **Caméras :** vidéos publiques en direct
 
 ## À savoir
 
 - Les positions viennent de réseaux de récepteurs, souvent bénévoles. Il peut manquer des appareils, surtout au large.
 - Ne pas utiliser pour piloter ni pour naviguer.
+- Les catastrophes affichées ne remplacent pas les alertes officielles. En cas de danger, suivez les consignes des autorités.
 - Vigie n'a pas de serveur. Le téléphone interroge directement les fournisseurs de données, qui voient donc son adresse IP et la zone affichée. Vos suivis et réglages restent sur le téléphone.
 - Une fois par jour, l'application regarde ici si une nouvelle version existe. C'est désactivable dans Réglages.
 
@@ -39,6 +43,8 @@ Empreinte SHA-256 du certificat de signature, identique pour toutes les versions
 ## Sources et licences
 
 Les sources de données sont citées dans l'application (Réglages). Les licences des composants sont dans [LICENCES-TIERS.txt](LICENCES-TIERS.txt).
+
+Le catalogue du ciel (`ciel.json`, dans l'application) est tiré de HYG et d'OpenNGC, et reste partagé sous licence CC BY-SA 4.0.
 
 Les maquettes d'avions viennent de FlightGear, FGMEMBERS et des dépôts [fr24-3d-models](https://github.com/Flightradar24/fr24-3d-models) et [FlightAirMap-3dmodels](https://github.com/Ysurac/FlightAirMap-3dmodels), sous licence GPL v2. Les versions modifiées pour Vigie sont dans [maquettes-3d](maquettes-3d), avec [la licence](maquettes-3d/LICENCE.txt).
 
