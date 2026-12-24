@@ -20,7 +20,7 @@ Il faut Android 7 ou plus récent. L'application n'est pas sur le Play Store : v
 - **Vues :** carte, globe, vue 3D, cockpit et passerelle, vue AR
 - **Météo :** température, vent, pluie, radar, foudre et plus, à superposer
 - **Aéroports :** plan, météo, et carte officielle pour la France
-- **Catastrophes naturelles :** séismes, tsunamis, volcans, cyclones, inondations et feux, avec les zones touchées
+- **Catastrophes naturelles :** séismes, tsunamis, volcans, cyclones et inondations, avec les zones touchées
 - **Espace :** ISS et satellites, avec les prochains passages, lancements de fusées et sites de lancement
 - **Carte du ciel :** étoiles, constellations, planètes, galaxies et nébuleuses, en suivant les mouvements du téléphone
 - **Univers en 3D :** planètes et lunes avec leur vraie surface, étoiles et galaxies, de 1800 à 2050
