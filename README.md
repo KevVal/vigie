@@ -29,7 +29,7 @@ Il faut Android 7 ou plus récent. L'application n'est pas sur le Play Store : v
 - **Carte du ciel :** étoiles, constellations, planètes, galaxies et nébuleuses, en suivant les mouvements du téléphone
 - **Univers en 3D :** planètes et lunes avec leur vraie surface, étoiles et galaxies, trous noirs, exoplanètes, astéroïdes et comètes, de 1800 à 2050
 - **Photos de l'espace :** galerie de vraies photos (Webb, Hubble, sondes de la NASA)
-- **Histoire :** 181 lieux, épaves célèbres, sous-marins perdus, catastrophes aériennes, cimetières d'avions et de navires
+- **Histoire :** 198 lieux, navires et sous-marins perdus, catastrophes aériennes, accidents spatiaux, cimetières d'avions et de navires
 - **Caméras :** vidéos publiques en direct
 - **Signalement de bug :** message, photos et vidéo envoyés depuis l'appli, réponse dans l'appli
 

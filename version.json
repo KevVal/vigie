@@ -1,19 +1,19 @@
 {
- "version": "1.21",
+ "version": "1.22",
  "date": "2026-12-25",
- "sha256": "ef679d803b5b0527dec851b0ccd5fc3a8d6d52bcc36b41ba8882ae3b29fb47ce",
+ "sha256": "9749a9c6240eeabe372292aec12c634e93c2941ab872daba05fd6a233c58510b",
  "nouveautes": [
-  "Histoire : 181 lieux sur la carte et le globe, avec fiche et photo",
-  "Épaves célèbres et sous-marins perdus : Titanic, Titan, Bismarck, Koursk, La Minerve",
-  "Catastrophes aériennes : Tenerife, Rio – Paris, Concorde",
-  "Cimetières d'avions et de navires, avec un bouton pour les voir en vue satellite",
-  "Filtres par famille et par époque, et recherche par nom"
+  "Histoire : nouvelle famille « Accidents spatiaux » (Apollo 1, Challenger, Columbia, Point Nemo…), 198 lieux en tout",
+  "Histoire : le lieu choisi est placé au centre de la carte ou du globe",
+  "Fiches d'histoire plus courtes, à agrandir en touchant leur titre",
+  "Navires et sous-marins réunis dans une seule famille",
+  "Toucher le titre d'une fiche ne cache plus les boutons du haut"
  ],
  "nouveautes_en": [
-  "History: 181 places on the map and globe, with details and photo",
-  "Famous wrecks and lost submarines: Titanic, Titan, Bismarck, Kursk, Minerve",
-  "Air disasters: Tenerife, Rio – Paris, Concorde",
-  "Aircraft boneyards and ship graveyards, with a button to see them by satellite",
-  "Filters by type and period, and search by name"
+  "History: new “Space accidents” group (Apollo 1, Challenger, Columbia, Point Nemo…), 198 places in all",
+  "History: the chosen place is centred on the map or globe",
+  "Shorter history cards: tap the title to enlarge them",
+  "Ships and submarines merged into one group",
+  "Tapping a card's title no longer hides the top buttons"
  ]
 }
