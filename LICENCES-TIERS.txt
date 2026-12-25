@@ -26,7 +26,7 @@ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
 OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-=== maplibre-gl
+=== maplibre-gl (modifié pour Vigie : choix de la finesse du sol en vue 3D)
 Copyright (c) 2023, MapLibre contributors
 
 All rights reserved.
@@ -454,4 +454,4 @@ Lieux et articles d'ensemble : Wikipédia (CC BY-SA). Photos : Wikimedia Commons
 === Langues (version 1.15)
 Traduction anglaise : Vigie. Noms des constellations : dénominations latines de l Union astronomique internationale.
 
-Métiers des appareils (version 1.16) : codes d exploitants de l ordre FAA JO 7340.2, choisis par Vigie.
+Services des appareils (version 1.16) : codes d exploitants de l ordre FAA JO 7340.2, choisis par Vigie.

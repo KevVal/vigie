@@ -19,7 +19,7 @@ Il faut Android 7 ou plus récent. L'application n'est pas sur le Play Store : v
 ## Ce que fait Vigie
 
 - **Trafic :** avions, hélicoptères et navires, avec trajet, photos en grand, suivis et alertes
-- **Filtres :** par type d'appareil, compagnie ou métier (militaire, médical, garde-côtes, police, pompiers, NASA)
+- **Filtres :** par type d'appareil, compagnie ou service (militaire, médical, garde-côtes, police, pompiers, NASA)
 - **Vues :** carte, globe, vue 3D, cockpit et passerelle, vue AR
 - **Météo :** température, vent, pluie, radar, foudre et plus, à superposer
 - **Aéroports :** plan, météo, et carte officielle pour la France

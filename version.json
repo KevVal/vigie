@@ -1,19 +1,19 @@
 {
- "version": "1.16",
+ "version": "1.16.4",
  "date": "2026-12-25",
- "sha256": "c794334d87e85829b98ae7e8b0b63b179b979aae0a7da15bae4c7e107700799a",
+ "sha256": "4fa4936781df5a70c4007f53a6814929104d7b3a2a80976c0836363502f162b5",
  "nouveautes": [
-  "Vigie en français ou en anglais : langue du téléphone, ou au choix dans Réglages",
-  "Unités et format de l'heure selon le pays quand l'appli est en anglais",
-  "Filtres par métier : militaire, médical, garde-côtes, police, pompiers, NASA et vols officiels",
-  "Photos et images satellite en grand dans l'appli, avec zoom",
-  "Modèles 3D : réglage séparé pour le zoom et pour l'élément choisi"
+  "Vue 3D : l'appli ne se fige plus quand on tourne la caméra ou qu'on zoome de près",
+  "3D allégée bien plus légère, et test 3D automatique dans Réglages",
+  "Filtres par service : le mot « métier » est remplacé",
+  "Réglages simplifiés : plus d'e-mail, de jeton ni de clé à remplir",
+  "Détresse : message plus clair ; météo : couche « Visibilité » retirée, traits du vent plus lisibles"
  ],
  "nouveautes_en": [
-  "Vigie in French or English: the phone's language, or your choice in Settings",
-  "Units and time format by country when the app is in English",
-  "Filters by role: military, medical, coast guard, police, fire, NASA and official flights",
-  "Photos and satellite images full screen in the app, with zoom",
-  "3D models: separate settings for zooming and for the selected item"
+  "3D view: the app no longer freezes when you turn the camera or zoom in close",
+  "Much lighter Light 3D, and an automatic 3D test in Settings",
+  "Filters by service: clearer wording",
+  "Simpler settings: no more e-mail, token or key to fill in",
+  "Distress: clearer message; weather: “Visibility” layer removed, wind streaks easier to read"
  ]
 }
