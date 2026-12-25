@@ -1,19 +1,19 @@
 {
- "version": "1.20",
+ "version": "1.21",
  "date": "2026-12-25",
- "sha256": "ff5cb3bfba50f27550eb6dd961e3dd9e12d55b9c79e020e11a59c7887a228eb2",
+ "sha256": "ef679d803b5b0527dec851b0ccd5fc3a8d6d52bcc36b41ba8882ae3b29fb47ce",
  "nouveautes": [
-  "Signaler un bug ou une idée depuis n'importe quel écran, avec photos et vidéo : la réponse arrive dans Vigie",
-  "Espace : galerie de vraies photos, trous noirs, exoplanètes, astéroïdes et comètes",
-  "ISS et Tiangong en 3D à vitesse réelle, avec hublot ; maquettes réalistes des satellites",
-  "Satellites : plusieurs types affichés en même temps",
-  "Hélicoptères de secours mieux reconnus (SAMU, Helimed, Rega) et photos plus nombreuses"
+  "Histoire : 181 lieux sur la carte et le globe, avec fiche et photo",
+  "Épaves célèbres et sous-marins perdus : Titanic, Titan, Bismarck, Koursk, La Minerve",
+  "Catastrophes aériennes : Tenerife, Rio – Paris, Concorde",
+  "Cimetières d'avions et de navires, avec un bouton pour les voir en vue satellite",
+  "Filtres par famille et par époque, et recherche par nom"
  ],
  "nouveautes_en": [
-  "Report a bug or an idea from any screen, with photos and video: the reply arrives in Vigie",
-  "Space: gallery of real photos, black holes, exoplanets, asteroids and comets",
-  "ISS and Tiangong in 3D at real speed, with a window view; realistic satellite models",
-  "Satellites: several types shown at the same time",
-  "Rescue helicopters better recognised (SAMU, Helimed, Rega) and more photos"
+  "History: 181 places on the map and globe, with details and photo",
+  "Famous wrecks and lost submarines: Titanic, Titan, Bismarck, Kursk, Minerve",
+  "Air disasters: Tenerife, Rio – Paris, Concorde",
+  "Aircraft boneyards and ship graveyards, with a button to see them by satellite",
+  "Filters by type and period, and search by name"
  ]
 }

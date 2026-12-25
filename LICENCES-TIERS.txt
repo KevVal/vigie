@@ -461,3 +461,6 @@ Services des appareils (version 1.16) : codes d exploitants de l ordre FAA JO 73
 Maquettes de la NASA, « NASA 3D Resources » (github.com/nasa/NASA-3D-Resources), libres de droits : Hubble, Terra, Aqua, Aura, Landsat 7 et 8, Suomi NPP, GOES, POES, TDRS, Sentinel-6, Jason-2, ICESat-2, GRACE, RADARSAT-1, Fermi, Swift, GPM, CloudSat, OCO-2, QuikSCAT, TOPEX, Hinode, Tselina-2, CubeSat. La NASA ne cautionne pas Vigie.
 GPS, Galileo, Starlink, Meteosat, Envisat, satellites de télécommunications et étages de fusée : dessinés par Vigie.
 Lumières des villes : NASA, VIIRS City Lights 2012 (GIBS). Identification des navires : Wikidata (CC0).
+
+=== Histoire (version 1.21)
+Positions, dates et bilans recoupés avec Wikipédia et Wikidata (CC0). Textes écrits pour Vigie. Photos : Wikimedia Commons, auteur et licence affichés sous chaque photo.

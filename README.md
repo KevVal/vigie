@@ -29,6 +29,7 @@ Il faut Android 7 ou plus récent. L'application n'est pas sur le Play Store : v
 - **Carte du ciel :** étoiles, constellations, planètes, galaxies et nébuleuses, en suivant les mouvements du téléphone
 - **Univers en 3D :** planètes et lunes avec leur vraie surface, étoiles et galaxies, trous noirs, exoplanètes, astéroïdes et comètes, de 1800 à 2050
 - **Photos de l'espace :** galerie de vraies photos (Webb, Hubble, sondes de la NASA)
+- **Histoire :** 181 lieux, épaves célèbres, sous-marins perdus, catastrophes aériennes, cimetières d'avions et de navires
 - **Caméras :** vidéos publiques en direct
 - **Signalement de bug :** message, photos et vidéo envoyés depuis l'appli, réponse dans l'appli
 
@@ -53,6 +54,8 @@ Empreinte SHA-256 du certificat de signature, identique pour toutes les versions
 Les sources de données sont citées dans l'application (Réglages). Les licences des composants sont dans [LICENCES-TIERS.txt](LICENCES-TIERS.txt).
 
 Le catalogue du ciel (`ciel.json`, dans l'application) est tiré de HYG et d'OpenNGC, et reste partagé sous licence CC BY-SA 4.0.
+
+Les lieux d'histoire sont recoupés avec Wikipédia et Wikidata. Leurs photos viennent de Wikimedia Commons, avec l'auteur et la licence affichés dans l'application.
 
 Les maquettes d'avions viennent de FlightGear, FGMEMBERS et des dépôts [fr24-3d-models](https://github.com/Flightradar24/fr24-3d-models) et [FlightAirMap-3dmodels](https://github.com/Ysurac/FlightAirMap-3dmodels), sous licence GPL v2. Les versions modifiées pour Vigie sont dans [maquettes-3d](maquettes-3d), avec [la licence](maquettes-3d/LICENCE.txt).
 
