@@ -25,17 +25,20 @@ Il faut Android 7 ou plus récent. L'application n'est pas sur le Play Store : v
 - **Aéroports :** plan, météo, et carte officielle pour la France
 - **Catastrophes naturelles :** séismes, tsunamis, volcans, cyclones et inondations, avec les zones touchées et des images satellite récentes
 - **Suivi d'actualité :** les derniers titres sur un événement au choix, les sources officielles et des alertes
-- **Espace :** ISS et satellites, avec les prochains passages, lancements de fusées et sites de lancement
+- **Espace :** ISS, Tiangong et satellites, avec vue 3D rapprochée, prochains passages, lancements de fusées et sites de lancement
 - **Carte du ciel :** étoiles, constellations, planètes, galaxies et nébuleuses, en suivant les mouvements du téléphone
-- **Univers en 3D :** planètes et lunes avec leur vraie surface, étoiles et galaxies, de 1800 à 2050
+- **Univers en 3D :** planètes et lunes avec leur vraie surface, étoiles et galaxies, trous noirs, exoplanètes, astéroïdes et comètes, de 1800 à 2050
+- **Photos de l'espace :** galerie de vraies photos (Webb, Hubble, sondes de la NASA)
 - **Caméras :** vidéos publiques en direct
+- **Signalement de bug :** message, photos et vidéo envoyés depuis l'appli, réponse dans l'appli
 
 ## À savoir
 
 - Les positions viennent de réseaux de récepteurs, souvent bénévoles. Il peut manquer des appareils, surtout au large.
 - Ne pas utiliser pour piloter ni pour naviguer.
 - Les catastrophes affichées ne remplacent pas les alertes officielles. En cas de danger, suivez les consignes des autorités.
-- Vigie n'a pas de serveur. Le téléphone interroge directement les fournisseurs de données, qui voient donc son adresse IP et la zone affichée. Vos suivis et réglages restent sur le téléphone, sauf les sujets d'actualité suivis : ils sont envoyés à Google Actualités (ou à GDELT en secours) et à Wikipédia pour la recherche.
+- Pour le trafic, la météo et l'espace, Vigie ne passe par aucun serveur à elle : le téléphone interroge directement les fournisseurs de données, qui voient donc son adresse IP et la zone affichée. Vos suivis et réglages restent sur le téléphone, sauf les sujets d'actualité suivis : ils sont envoyés à Google Actualités (ou à GDELT en secours) et à Wikipédia pour la recherche.
+- Un signalement de bug est envoyé seulement si vous le décidez, à un relais hébergé chez Cloudflare et lu par le responsable de Vigie. Il contient votre message, les photos ou la vidéo choisies, la version de Vigie, le modèle du téléphone et les réglages activés, jamais votre position ni vos suivis. Photos et vidéos sont effacées au bout de 7 jours ; le reste est effacé par le responsable.
 - Les titres d'actualité viennent de Google Actualités, pour un usage personnel et non commercial. Les articles s'ouvrent chez leurs éditeurs.
 - Une fois par jour, l'application regarde ici si une nouvelle version existe. C'est désactivable dans Réglages.
 
@@ -57,4 +60,4 @@ Vigie est un projet personnel, sans lien avec Flightradar24, ADS-B Exchange ou V
 
 ## Contact
 
-Une question ou un problème : ouvrez une [issue](https://github.com/KevVal/vigie/issues).
+Un bug ou une idée : dans Vigie, Réglages, puis « Signaler un bug ou une idée ». Vous pouvez aussi ouvrir une [issue](https://github.com/KevVal/vigie/issues).

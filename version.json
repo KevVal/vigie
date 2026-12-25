@@ -1,19 +1,19 @@
 {
- "version": "1.16.4",
+ "version": "1.20",
  "date": "2026-12-25",
- "sha256": "4fa4936781df5a70c4007f53a6814929104d7b3a2a80976c0836363502f162b5",
+ "sha256": "ff5cb3bfba50f27550eb6dd961e3dd9e12d55b9c79e020e11a59c7887a228eb2",
  "nouveautes": [
-  "Vue 3D : l'appli ne se fige plus quand on tourne la caméra ou qu'on zoome de près",
-  "3D allégée bien plus légère, et test 3D automatique dans Réglages",
-  "Filtres par service : le mot « métier » est remplacé",
-  "Réglages simplifiés : plus d'e-mail, de jeton ni de clé à remplir",
-  "Détresse : message plus clair ; météo : couche « Visibilité » retirée, traits du vent plus lisibles"
+  "Signaler un bug ou une idée depuis n'importe quel écran, avec photos et vidéo : la réponse arrive dans Vigie",
+  "Espace : galerie de vraies photos, trous noirs, exoplanètes, astéroïdes et comètes",
+  "ISS et Tiangong en 3D à vitesse réelle, avec hublot ; maquettes réalistes des satellites",
+  "Satellites : plusieurs types affichés en même temps",
+  "Hélicoptères de secours mieux reconnus (SAMU, Helimed, Rega) et photos plus nombreuses"
  ],
  "nouveautes_en": [
-  "3D view: the app no longer freezes when you turn the camera or zoom in close",
-  "Much lighter Light 3D, and an automatic 3D test in Settings",
-  "Filters by service: clearer wording",
-  "Simpler settings: no more e-mail, token or key to fill in",
-  "Distress: clearer message; weather: “Visibility” layer removed, wind streaks easier to read"
+  "Report a bug or an idea from any screen, with photos and video: the reply arrives in Vigie",
+  "Space: gallery of real photos, black holes, exoplanets, asteroids and comets",
+  "ISS and Tiangong in 3D at real speed, with a window view; realistic satellite models",
+  "Satellites: several types shown at the same time",
+  "Rescue helicopters better recognised (SAMU, Helimed, Rega) and more photos"
  ]
 }

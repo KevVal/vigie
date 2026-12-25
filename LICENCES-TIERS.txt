@@ -436,6 +436,7 @@ Voie lactée : ESA, Gaia, DPAC (CC BY-SA 3.0 IGO), carte de flux en couleurs, im
 Photos du ciel : Digitized Sky Survey 2 (STScI, AAO, Caltech), service hips2fits du CDS, Strasbourg.
 Textes : Wikipédia (CC BY-SA). Photos : Wikimedia Commons, auteurs cités sous chaque image.
 
+Orbites des astéroïdes, comètes et planètes naines : NASA/JPL Small-Body Database.
 Orbites des lunes : ajustées par Vigie sur NASA/JPL Horizons et PyEphem.
 
 === Globes des astres (version 1.13.3), images réduites par Vigie
@@ -455,3 +456,8 @@ Lieux et articles d'ensemble : Wikipédia (CC BY-SA). Photos : Wikimedia Commons
 Traduction anglaise : Vigie. Noms des constellations : dénominations latines de l Union astronomique internationale.
 
 Services des appareils (version 1.16) : codes d exploitants de l ordre FAA JO 7340.2, choisis par Vigie.
+
+=== Satellites (version 1.18), maquettes allégées par Vigie
+Maquettes de la NASA, « NASA 3D Resources » (github.com/nasa/NASA-3D-Resources), libres de droits : Hubble, Terra, Aqua, Aura, Landsat 7 et 8, Suomi NPP, GOES, POES, TDRS, Sentinel-6, Jason-2, ICESat-2, GRACE, RADARSAT-1, Fermi, Swift, GPM, CloudSat, OCO-2, QuikSCAT, TOPEX, Hinode, Tselina-2, CubeSat. La NASA ne cautionne pas Vigie.
+GPS, Galileo, Starlink, Meteosat, Envisat, satellites de télécommunications et étages de fusée : dessinés par Vigie.
+Lumières des villes : NASA, VIIRS City Lights 2012 (GIBS). Identification des navires : Wikidata (CC0).
