@@ -450,3 +450,8 @@ Fichiers réunis par le paquet astraeus (MIT).
 Titres et liens : Google Actualités, flux lu par le téléphone comme un lecteur de flux personnel, pour un usage personnel et non commercial ; les articles restent la propriété de leurs éditeurs. En secours : projet GDELT.
 Images satellite : NASA Worldview Snapshots, GIBS et ESDIS ; VIIRS NOAA-20, Harmonized Landsat Sentinel-2 (contient des données Copernicus Sentinel).
 Lieux et articles d'ensemble : Wikipédia (CC BY-SA). Photos : Wikimedia Commons, auteurs cités.
+
+=== Langues (version 1.15)
+Traduction anglaise : Vigie. Noms des constellations : dénominations latines de l Union astronomique internationale.
+
+Métiers des appareils (version 1.16) : codes d exploitants de l ordre FAA JO 7340.2, choisis par Vigie.

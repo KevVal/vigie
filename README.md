@@ -2,7 +2,9 @@
 
 # Vigie
 
-Avions, hélicoptères, navires, satellites, météo et carte du ciel, sur Android. Sans compte, sans clé, sans publicité.
+Avions, hélicoptères, navires, satellites, météo et carte du ciel, sur Android. Sans compte, sans clé, sans publicité. En français et en anglais.
+
+*Vigie tracks planes, helicopters, ships, satellites and weather on Android, with no account and no ads. The app is available in English: it follows your phone's language.*
 
 **[Télécharger Vigie](https://github.com/KevVal/vigie/raw/main/Vigie.apk)** (version et nouveautés dans [version.json](version.json))
 
@@ -16,7 +18,8 @@ Il faut Android 7 ou plus récent. L'application n'est pas sur le Play Store : v
 
 ## Ce que fait Vigie
 
-- **Trafic :** avions, hélicoptères et navires, avec trajet, photos, filtres, suivis et alertes
+- **Trafic :** avions, hélicoptères et navires, avec trajet, photos en grand, suivis et alertes
+- **Filtres :** par type d'appareil, compagnie ou métier (militaire, médical, garde-côtes, police, pompiers, NASA)
 - **Vues :** carte, globe, vue 3D, cockpit et passerelle, vue AR
 - **Météo :** température, vent, pluie, radar, foudre et plus, à superposer
 - **Aéroports :** plan, météo, et carte officielle pour la France
